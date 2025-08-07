@@ -1,0 +1,26 @@
+body {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+#SC {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 10vh;
+  background-color: #e0e0e0;
+}
+#input {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+#output {
+  flex: 1 0 30%;
+  padding: 20px;
+  margin: 10px;
+  font-size: 16px;
+}
